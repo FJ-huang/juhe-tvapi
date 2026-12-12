@@ -301,11 +301,6 @@
             "api": "https://pz.v88.qzz.io/?url=https://cj.rycjapi.com/api.php/provide/vod",
             "detail": "https://pz.v88.qzz.io"
         },
-        "zy": {
-            "name": "百度云zy(代理)",
-            "api": "https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod",
-            "detail": "https://pz.v88.qzz.io"
-        },
         "jinyingzy.com": {
             "name": "🎬金鹰点播",
             "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
@@ -1068,15 +1063,6 @@
             "key": "ruyi_2",
             "name": "如意资源(代理)",
             "api": "https://pz.v88.qzz.io/?url=https://cj.rycjapi.com/api.php/provide/vod",
-            "type": 1,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "zy",
-            "name": "百度云zy(代理)",
-            "api": "https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod",
             "type": 1,
             "searchable": 1,
             "quickSearch": 1,
